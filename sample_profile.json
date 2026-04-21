@@ -1,0 +1,81 @@
+{
+  "_comment": "ChronoLife — Sample Profile v1.0 | Bachelor Cybersécurité + Taekwondo + Burger King",
+  "name": "Étudiant ChronoLife",
+  "age": 20,
+  "chronotype": "intermediate",
+  "program": "Bachelor Cybersécurité — B1",
+  "school": "ESIEA La Défense",
+  "school_location": {
+    "name": "ESIEA Paris",
+    "address": "9 Rue Vésale, 75005 Paris (campus La Défense)",
+    "zone": "La Défense",
+    "lat": 48.8960,
+    "lng": 2.2340
+  },
+  "sport": "Taekwondo",
+  "sport_level": "Compétiteur Haut Niveau — Ceinture Noire 1er Dan",
+  "belt_rank": "1er Dan",
+  "sport_location": {
+    "name": "Club TKD Paris 18e",
+    "address": "Paris 18ème arrondissement",
+    "zone": "Paris 18",
+    "lat": 48.8920,
+    "lng": 2.3480
+  },
+  "employer": "Burger King",
+  "job_location": {
+    "name": "Burger King Paris 8e",
+    "address": "Avenue des Champs-Élysées / Paris 8e",
+    "zone": "Paris 8",
+    "lat": 48.8698,
+    "lng": 2.3079
+  },
+  "home_location": {
+    "name": "Domicile",
+    "address": "Paris 18ème arrondissement",
+    "zone": "Paris 18",
+    "lat": 48.8920,
+    "lng": 2.3470
+  },
+  "job_hours_week": 20,
+  "sleep_goal_h": 8.0,
+  "weekly_recovery_days": 1,
+  "max_daily_energy": 18,
+  "commute_buffer_min": 15,
+  "school_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "school_hours": { "start": "09:00", "end": "17:00" },
+  "_weekly_breakdown": {
+    "school_hours": 40,
+    "taekwondo_hours": 5,
+    "job_hours": 20,
+    "commute_hours_estimated": 6.5,
+    "study_hours": 4,
+    "recovery_hours": 3,
+    "total_structured_hours": 78.5,
+    "_note": "Leaves ~89.5h for sleep (56h target at 8h/night) and free time (~33.5h)"
+  },
+  "_taekwondo_schedule": {
+    "Tuesday":   { "time": "18:30", "duration_min": 90,  "type": "Technique" },
+    "Wednesday": { "time": "19:30", "duration_min": 90,  "type": "Sparring" },
+    "Friday":    { "time": "19:00", "duration_min": 120, "type": "Prépa Compétition" }
+  },
+  "_job_schedule": {
+    "Monday":   { "time": "18:00", "duration_min": 240, "shift": "Service Soir" },
+    "Thursday": { "time": "18:00", "duration_min": 240, "shift": "Service Soir" },
+    "Saturday": { "time": "10:00", "duration_min": 480, "shift": "Journée" }
+  },
+  "_commute_matrix_paris": {
+    "home_p18_to_school_ladefense": {
+      "duration_min": 45, "line": "Metro 4 + RER A", "stress_factor": 1.4
+    },
+    "school_ladefense_to_job_p8": {
+      "duration_min": 20, "line": "Metro 1", "stress_factor": 1.1
+    },
+    "job_p8_to_sport_p18": {
+      "duration_min": 30, "line": "Metro 2 + Bus", "stress_factor": 1.2
+    },
+    "sport_p18_to_home_p18": {
+      "duration_min": 15, "line": "À pied", "stress_factor": 1.0
+    }
+  }
+}
